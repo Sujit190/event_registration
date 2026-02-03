@@ -1,0 +1,28 @@
+{
+  "name": "custom/event_registration",
+  "type": "drupal-custom-module",
+  "description": "Custom Drupal 10 module for event registration with email notifications and admin management",
+  "keywords": ["Drupal", "Event Registration", "Custom Module"],
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/yourusername/event_registration",
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "require": {
+    "php": ">=8.1",
+    "drupal/core": "^10.0"
+  },
+  "require-dev": {
+    "drupal/core-dev": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Drupal\\event_registration\\": "event_registration/src/"
+    }
+  },
+  "extra": {
+    "drupal": {
+      "version": "10.x-1.0",
+      "datestamp": "1738627200"
+    }
+  }
+}

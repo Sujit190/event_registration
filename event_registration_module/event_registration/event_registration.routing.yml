@@ -1,0 +1,66 @@
+event_registration.event_config_form:
+  path: '/admin/config/event-registration/event-config'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventConfigForm'
+    _title: 'Event Configuration'
+  requirements:
+    _permission: 'administer event registration'
+
+event_registration.registration_form:
+  path: '/event-registration'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventRegistrationForm'
+    _title: 'Event Registration'
+  requirements:
+    _permission: 'access content'
+
+event_registration.settings_form:
+  path: '/admin/config/event-registration/settings'
+  defaults:
+    _form: '\Drupal\event_registration\Form\EventRegistrationSettingsForm'
+    _title: 'Event Registration Settings'
+  requirements:
+    _permission: 'administer event registration'
+
+event_registration.admin_listing:
+  path: '/admin/event-registration/list'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationController::listRegistrations'
+    _title: 'Event Registrations'
+  requirements:
+    _permission: 'view event registrations'
+
+event_registration.ajax_event_dates:
+  path: '/event-registration/ajax/event-dates'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationAjaxController::getEventDates'
+  requirements:
+    _permission: 'access content'
+
+event_registration.ajax_event_names:
+  path: '/event-registration/ajax/event-names'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationAjaxController::getEventNames'
+  requirements:
+    _permission: 'access content'
+
+event_registration.ajax_admin_events:
+  path: '/admin/event-registration/ajax/events'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationAjaxController::getAdminEvents'
+  requirements:
+    _permission: 'view event registrations'
+
+event_registration.ajax_admin_registrations:
+  path: '/admin/event-registration/ajax/registrations'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationAjaxController::getAdminRegistrations'
+  requirements:
+    _permission: 'view event registrations'
+
+event_registration.export_csv:
+  path: '/admin/event-registration/export-csv'
+  defaults:
+    _controller: '\Drupal\event_registration\Controller\EventRegistrationController::exportCsv'
+  requirements:
+    _permission: 'view event registrations'

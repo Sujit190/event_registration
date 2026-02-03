@@ -1,0 +1,7 @@
+administer event registration:
+  title: 'Administer event registration'
+  description: 'Configure event registration settings and manage events'
+
+view event registrations:
+  title: 'View event registrations'
+  description: 'View and export event registration data'
